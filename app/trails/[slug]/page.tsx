@@ -1,6 +1,8 @@
 import { getTrail } from "@/lib/trails";
 import { notFound } from "next/navigation";
 import dynamic from "next/dynamic";
+import { useState } from "react";
+
 
 // TODO (Task 1): export generateStaticParams that returns one { slug } for every trail.
 // TODO (Task 1): if getTrail(params.slug) finds nothing, call notFound().
